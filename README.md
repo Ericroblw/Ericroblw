@@ -1,6 +1,6 @@
 # Hola, soy Eric 👋
 
-Desarrollador **Full Stack** enfocado en crear aplicaciones web modernas, funcionales y con código limpio. Actualmente profundizando en **Inteligencia Artificial, Big Data y arquitecturas Cloud**.
+Desarrollador **Full Stack** enfocado en crear aplicaciones web modernas, funcionales y con código limpio. Actualmente profundizando en **Inteligencia Artificial, Big Data y arquitecturas Cloud** .
 
 ---
 
